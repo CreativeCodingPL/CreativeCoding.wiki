@@ -1,5 +1,3 @@
-#Warsztat: Creative Coding
-
 ##Epizod 1 - Kod tworzywem projektanta
 
 ###Prezentacja
