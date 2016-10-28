@@ -1,4 +1,4 @@
-##Epizod 1 - Kod tworzywem projektanta
+##Epizod 01 - Kod tworzywem projektanta
 
 ###Prezentacja
 - Każdy może kodować!
