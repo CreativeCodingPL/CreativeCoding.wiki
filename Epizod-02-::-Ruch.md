@@ -3,7 +3,7 @@
 - powtorka draw i setup
 - zmienne
 - random
-- saveFrame
+- saveFrame, ####.tif
 - keyPressed
 - typy zmiennych float, Pimage
 - "aaa" znaczy String
@@ -11,3 +11,5 @@
 - noise, 
 - ruch browna 
 - PImage
+
+## Zadanie domowe: zrobić film Movie Maker
