@@ -1,0 +1,19 @@
+#Warsztat: Creative Coding
+
+##Epizod 1 - Kod tworzywem projektanta
+
+###Prezentacja
+- Każdy może kodować!
+- Szkoła i efekt wyuczonej bezradności
+- https://pl.wikipedia.org/wiki/Wyuczona_bezradność
+- Kod w sztuce, nauce, designie, społeczeństwie
+
+###Processing 
+- point, line, ellipse 
+- kolory: RGB, G, #, RGBA
+- stroke, fill, strokeWeight
+- setup, draw, 
+- mouseX, mouseY
+
+###Zadanie domowe obejrzeć: http://hello.processing.org
+ 
