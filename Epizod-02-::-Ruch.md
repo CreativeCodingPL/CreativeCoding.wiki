@@ -12,4 +12,4 @@
 - ruch browna 
 - PImage
 
-## Zadanie domowe: zrobić film Movie Maker
+## Zadanie domowe: zrobić film w Movie Maker
