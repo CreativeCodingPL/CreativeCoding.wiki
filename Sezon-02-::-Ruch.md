@@ -13,3 +13,9 @@
 - PImage
 
 ## Zadanie domowe: zrobić film w Movie Maker
+
+## Materiały pomocnicze
+- Interactivity
+https://processing.org/tutorials/interactivity/
+- Noise i ruch browna
+http://natureofcode.com/book/introduction/
