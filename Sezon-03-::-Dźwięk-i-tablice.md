@@ -13,7 +13,8 @@
 ## Materiały pomocnicze
 
 - Arrays
-https://processing.org/tutorials/arrays
+https://processing.org/tutorials/arrays/
 - Sound
-https://processing.org/tutorials/sound
-
+https://processing.org/tutorials/sound/
+- Images and Pixels
+https://processing.org/tutorials/pixels/
