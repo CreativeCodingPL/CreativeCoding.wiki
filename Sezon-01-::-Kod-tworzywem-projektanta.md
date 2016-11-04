@@ -16,4 +16,7 @@
 ###Zadanie domowe obejrzeć: http://hello.processing.org
  
 ###Materiały pomocnicze
-- Kolory
+- Color
+https://processing.org/tutorials/color/
+- Coordinate System and Shapes
+https://processing.org/tutorials/drawing/
