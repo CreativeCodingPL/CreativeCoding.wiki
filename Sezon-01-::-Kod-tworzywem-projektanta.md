@@ -15,3 +15,5 @@
 
 ###Zadanie domowe obejrzeć: http://hello.processing.org
  
+###Materiały pomocnicze
+- Kolory
