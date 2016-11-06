@@ -1,13 +1,14 @@
 #Sezon 03 :: Dźwięk i tablice
 
-- typ zmiennej Int
-- For
-- Array
-- pixels[]
+- int - typ zmienne całkowite
+- For - pętla, powtarzanie określoną liczę razy, przechodzenie przez tablicę, zagnieżdżanie czyli pętle w pętli
+- Array - zmienna tablicowa, odwoływanie się do elementów tablicy poprze indeks, tworzenie tablicy na podstawie listy wartości, tworzenie tablicy o zadanym wymiarze poprze operator new 
+- new - operator tworzenia nowego elementu o złożonej strukturze np. int[] dane = new array[100];
+- pixels[] - bezpośredni dostęp do pixeli w grafice bitmapowej.
 - Instalowanie bibliotek
 - Bibiloteka Sound
-- map()
-- SinOsc
+- map() - mapowanie zakresu wartości
+- SinOsc - generator fali dźwiękowej o przebiegu sinusoidalnym.
 
 ## Zadanie domowe: Melodia odgrywana z danych w tablicy
 
