@@ -1,8 +1,8 @@
 #Sezon 03 :: Dźwięk i tablice
 
 - int - typ zmienne całkowite
-- For - pętla, powtarzanie określoną liczę razy, przechodzenie przez tablicę, zagnieżdżanie czyli pętle w pętli
-- Array - zmienna tablicowa, odwoływanie się do elementów tablicy poprze indeks, tworzenie tablicy na podstawie listy wartości, tworzenie tablicy o zadanym wymiarze poprze operator new 
+- for - pętla, powtarzanie określoną liczę razy, przechodzenie przez tablicę, zagnieżdżanie czyli pętle w pętli
+- array - zmienna tablicowa, odwoływanie się do elementów tablicy poprze indeks, tworzenie tablicy na podstawie listy wartości, tworzenie tablicy o zadanym wymiarze poprze operator new 
 - new - operator tworzenia nowego elementu o złożonej strukturze np. int[] dane = new array[100];
 - pixels[] - bezpośredni dostęp do pixeli w grafice bitmapowej.
 - Instalowanie bibliotek
