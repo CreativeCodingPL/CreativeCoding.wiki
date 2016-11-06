@@ -6,6 +6,7 @@
 - pixels[]
 - Instalowanie bibliotek
 - Bibiloteka Sound
+- map()
 - SinOsc
 
 ## Zadanie domowe: Melodia odgrywana z danych w tablicy
