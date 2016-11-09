@@ -11,5 +11,5 @@
 Stworzyć plakat z wektorową grafiką generatywną, zapisać do pdf i przynieść na zajęcia wydrukowany :) 
 
 ##Materiały pomocnicze
--Trigonometry Primer: https://processing.org/tutorials/trig/
--Krzywe: https://processing.org/tutorials/curves/
+- Trigonometry Primer: https://processing.org/tutorials/trig/
+- Krzywe: https://processing.org/tutorials/curves/
