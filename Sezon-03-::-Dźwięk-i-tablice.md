@@ -10,7 +10,9 @@
 - map() - mapowanie zakresu wartości
 - SinOsc - generator fali dźwiękowej o przebiegu sinusoidalnym.
 
-## Zadanie domowe: Melodia odgrywana z danych w tablicy
+## Zadanie domowe 
+Melodia odgrywana z danych w tablicy
+Przykładowe rozwiązania znajdziecie w katalogu "prace domowe rozwiazania".
 
 ## Materiały pomocnicze
 
@@ -20,3 +22,6 @@ https://processing.org/tutorials/arrays/
 https://processing.org/tutorials/sound/
 - Images and Pixels
 https://processing.org/tutorials/pixels/
+- Do pracy domowej jeszcze to: 
+https://pl.wikipedia.org/wiki/Dźwięk_(muzyka)
+http://www.fizykon.org/muzyka/muzyka_tabela_czestotliwosci_tonow.htm
