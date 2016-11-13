@@ -17,4 +17,4 @@ Stworzyć plakat łączący wektorową grafiką generatywną z typografią gener
 https://processing.org/tutorials/text/
 - Type + Code: Processing For Designers: 
 https://issuu.com/jpagecorrigan/docs/type-code_yeohyun-ahn 
-http://www.yeoahn.com
+- BEYOND PRINT: http://www.yeoahn.com
