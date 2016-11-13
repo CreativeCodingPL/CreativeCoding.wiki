@@ -13,5 +13,8 @@
 Stworzyć plakat łączący wektorową grafiką generatywną z typografią generatywną. Zapisać do pdf i przynieść na zajęcia wydrukowany :D 
 
 ##Materiały pomocnicze
-- Strings and Drawing Text: https://processing.org/tutorials/text/
-- Type + Code: Processing For Designers: https://issuu.com/jpagecorrigan/docs/type-code_yeohyun-ahn http://www.yeoahn.com
+- Strings and Drawing Text: 
+https://processing.org/tutorials/text/
+- Type + Code: Processing For Designers: 
+https://issuu.com/jpagecorrigan/docs/type-code_yeohyun-ahn 
+http://www.yeoahn.com
