@@ -1,5 +1,4 @@
-#Sezon 02 :: Ruch
-
+# Sezon 02 :: Ruch
 - powtorka draw i setup
 - zmienne
 - random
@@ -12,7 +11,8 @@
 - ruch browna 
 - PImage
 
-## Zadanie domowe: zrobić film w Movie Maker
+## Zadanie domowe
+Proszę zrobić film w Movie Maker z animacji poklatkowej zapisanej za pomocą saveFrame 
 
 ## Materiały pomocnicze
 - Interactivity
