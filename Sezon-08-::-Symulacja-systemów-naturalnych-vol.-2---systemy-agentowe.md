@@ -17,3 +17,4 @@ Przeróbcie przykład s08e05Arrive tak, żeby wiele obiektów podążało do jed
 ##Materiały pomocnicze
 - Autonomous Agents http://natureofcode.com/book/chapter-6-autonomous-agents/
 - Objects https://processing.org/tutorials/objects/
+- Vectors http://natureofcode.com/book/chapter-1-vectors/
