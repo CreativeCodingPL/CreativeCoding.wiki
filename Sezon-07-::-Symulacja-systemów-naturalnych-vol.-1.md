@@ -1,4 +1,4 @@
-#Sezon 07 :: Symulacja systemów naturalnych
+#Sezon 07 :: Symulacja systemów naturalnych vol. 1
 
 ##Poruszone zagadnienia
 
