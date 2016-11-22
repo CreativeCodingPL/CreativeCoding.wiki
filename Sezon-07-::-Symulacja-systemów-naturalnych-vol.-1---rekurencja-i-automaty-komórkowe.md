@@ -1,4 +1,4 @@
-#Sezon 07 :: Symulacja systemów naturalnych vol. 1
+#Sezon 07 :: Symulacja systemów naturalnych vol. 1 - rekurencja i automaty komórkowe
 
 ##Poruszone zagadnienia
 
