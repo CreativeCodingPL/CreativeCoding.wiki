@@ -1,4 +1,5 @@
 # Sezon 01 - Kod tworzywem projektanta
+### 25.10.2016
 
 ## Prezentacja
 - Każdy może kodować!
