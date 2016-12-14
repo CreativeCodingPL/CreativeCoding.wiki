@@ -9,7 +9,7 @@
 ### Wprowadzone polecenia 
 warunek?wartość1:wartość2, image.get(x,y), brightness(), hue(), saturation(), biblioteka processing.video: Capture, read(), start().    
  
-## WIĘKSZA PRACA - podsumowanie całego warsztatu Creative Coding 
+## WIĘKSZA PRACA czyli podsumowanie waszych umiejętności po ukończeniu warsztatu Creative Coding 
 Co Was zainspirowało? Jakie nowe pomysły pojawiły się po tym warsztacie? Niech podsumowanie tego będzie większa praca, którą będziemy mogli pokazać światu :D
 
 Prace będą wystawione w [ramkach](http://m.ikea.com/pl/pl/catalog/products/art/30291781/) w Galerii Wysokich Napięć, a potem przeniesione w rejon naszego FabLabu. Wideo z procesu generowania kodem będzie umieszczone na stronie creativecoding.pl
