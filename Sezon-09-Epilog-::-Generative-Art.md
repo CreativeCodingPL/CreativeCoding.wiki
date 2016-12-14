@@ -26,6 +26,8 @@ Praca powinna składać się z dwóch części:
 - Simulation and Nature in Design: http://n-e-r-v-o-u-s.com/education/simulation/index.php
 - Generative Design: http://www.generative-gestaltung.de/code
 - Studio A N F: http://anf.nu
+- https://youtu.be/cKzK88y3o1Q
+
  
 ## Materiały pomocnicze
 - Reaction-Diffusion Tutorial: http://www.karlsims.com/rd.html
