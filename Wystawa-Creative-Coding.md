@@ -21,6 +21,6 @@ I jeszcze instrukcja jak zrobić film z processing: https://youtu.be/G2hI9XL6oyk
 - Studio A N F: http://anf.nu
 - Generative Art: https://youtu.be/cKzK88y3o1Q
 - Reas (współtwórca Processing) http://www.bitforms.com/artists/reas http://reas.com
-- http://www.onformative.com/work/actelion-imagery-wizard/
+- onformative, a studio for digital art and design: http://www.onformative.com/work/actelion-imagery-wizard/
 - Quayola: http://www.bitforms.com/artists/quayola
 - Canogar: http://www.bitforms.com/artists/canogar
