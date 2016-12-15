@@ -19,6 +19,6 @@ I jeszcze instrukcja jak zrobić film z processing: https://youtu.be/G2hI9XL6oyk
 - Simulation and Nature in Design: http://n-e-r-v-o-u-s.com/education/simulation/index.php
 - Generative Design: http://www.generative-gestaltung.de/code
 - Studio A N F: http://anf.nu
-- https://youtu.be/cKzK88y3o1Q
+- Generative Art: https://youtu.be/cKzK88y3o1Q
 - http://reas.com
 - http://www.onformative.com/work/actelion-imagery-wizard/
