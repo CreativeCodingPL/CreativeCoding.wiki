@@ -22,3 +22,4 @@ I jeszcze instrukcja jak zrobić film z processing: https://youtu.be/G2hI9XL6oyk
 - Generative Art: https://youtu.be/cKzK88y3o1Q
 - http://reas.com
 - http://www.onformative.com/work/actelion-imagery-wizard/
+- Quayola: http://www.bitforms.com/artists/quayola
