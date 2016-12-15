@@ -23,3 +23,4 @@ I jeszcze instrukcja jak zrobić film z processing: https://youtu.be/G2hI9XL6oyk
 - http://reas.com
 - http://www.onformative.com/work/actelion-imagery-wizard/
 - Quayola: http://www.bitforms.com/artists/quayola
+- Canogar: http://www.bitforms.com/artists/canogar
