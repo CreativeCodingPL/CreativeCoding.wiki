@@ -29,7 +29,8 @@ I jeszcze instrukcja jak zrobić film z processing: https://youtu.be/G2hI9XL6oyk
 - Generative Design: http://www.generative-gestaltung.de/code
 - Studio A N F: http://anf.nu
 - https://youtu.be/cKzK88y3o1Q
-
+- http://reas.com
+- http://www.onformative.com/work/actelion-imagery-wizard/
  
 ## Materiały pomocnicze
 - Reaction-Diffusion Tutorial: http://www.karlsims.com/rd.html
