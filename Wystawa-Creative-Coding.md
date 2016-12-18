@@ -20,7 +20,13 @@ I jeszcze instrukcja jak zrobić film z processing: https://youtu.be/G2hI9XL6oyk
 - Generative Design: http://www.generative-gestaltung.de/code
 - Studio A N F: http://anf.nu
 - Generative Art: https://youtu.be/cKzK88y3o1Q
-- Reas (współtwórca Processing) http://www.bitforms.com/artists/reas http://reas.com
-- onformative, a studio for digital art and design: http://www.onformative.com/work/actelion-imagery-wizard/
-- Quayola: http://www.bitforms.com/artists/quayola
+- Casey Reas (współtwórca Processing) http://www.bitforms.com/artists/reas http://reas.com
+- onformative: http://www.onformative.com/work/actelion-imagery-wizard/
+- Quayola: http://www.bitforms.com/artists/quayola http://www.quayola.com
 - Canogar: http://www.bitforms.com/artists/canogar
+- OpenProcessing: https://www.openprocessing.org
+- Marcin Ignac: http://marcinignac.com http://variable.io
+- Joanie Lemercier: http://joanielemercier.com
+- Marius Watz: http://mariuswatz.com
+- Daniel Shiffman: http://shiffman.net
+- Anders Hoff: http://inconvergent.net
