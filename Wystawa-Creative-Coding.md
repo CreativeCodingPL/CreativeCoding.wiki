@@ -30,3 +30,6 @@ I jeszcze instrukcja jak zrobić film z processing: https://youtu.be/G2hI9XL6oyk
 - Marius Watz: http://mariuswatz.com
 - Daniel Shiffman: http://shiffman.net
 - Anders Hoff: http://inconvergent.net
+- Joshua Davis: http://www.joshuadavis.com
+- Reza Ali: http://www.syedrezaali.com
+- Generative Typography by Kyuha Shim: https://vimeo.com/138371379
