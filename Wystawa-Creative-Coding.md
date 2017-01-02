@@ -1,6 +1,6 @@
 # Wystawa Creative Coding
 
-Czyli WIĘKSZA praca własna. Podsumowanie waszych umiejętności po ukończeniu warsztatu Creative Coding 
+Czyli WIĘKSZA praca własna. Podsumowanie waszych umiejętności po ukończeniu warsztatu Creative Coding. 
 Co Was zainspirowało? Jakie nowe pomysły pojawiły się po tym warsztacie? Niech podsumowanie tego będzie większa praca, którą będziemy mogli pokazać światu :D
 
 Prace będą wystawione w [ramkach](http://m.ikea.com/pl/pl/catalog/products/art/30291781/) w Galerii Wysokich Napięć, a potem przeniesione w rejon naszego FabLabu. Wideo z procesu generowania kodem będzie umieszczone na stronie creativecoding.pl
