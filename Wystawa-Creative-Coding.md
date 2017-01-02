@@ -15,6 +15,7 @@ Prace będą wystawione w [ramkach](http://m.ikea.com/pl/pl/catalog/products/art
 
 I jeszcze instrukcja jak zrobić film z processing: https://youtu.be/G2hI9XL6oyk
 Jeżeli wolicie, można też nagrać zawartość ekranu i dźwięk za pomocą innego narzędzia np.
+
 - https://www.monosnap.com/
 - http://osxdaily.com/2010/11/16/screen-recorder-mac/
 
